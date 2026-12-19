@@ -51,6 +51,13 @@ through the platform's validation system.
 - Correct departmental OU placement achieved.
 - Successfully repeated provisioning independently.
 
+## Lab Evidence
+
+### Active Directory User Provisioning
+
+### Organizational Unit Placement
+
+### Successful Lab Completion
 
 ## Skills Demonstrated
 
