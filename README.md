@@ -1,16 +1,24 @@
 # IT Home Lab
 
-Hands-on Windows, networking, troubleshooting, and IT support labs documented for practical experience.
+Hands-on Windows, Active Directory, networking, and IT support labs focused on practical troubleshooting and system administration.
 
 ## Environment
 
+### Windows Desktop Environment
 - Windows 11 Pro ARM
 - UTM virtual machine
 - Standard and administrator user accounts
 - PowerShell
 - Windows built-in administrative tools
 
+### Windows Server Environment
+- Server Academy simulated Windows Server environment
+- Active Directory Domain Services (AD DS)
+- Active Directory Users and Computers (ADUC)
+
 ## Labs
+
+### Windows Desktop Support
 
 1. [Windows Performance and High-CPU Process Troubleshooting](labs/01-windows-performance-high-cpu-process-troubleshooting.md)
 2. [Local Windows User Administration](labs/02-local-windows-user-administration.md)
@@ -21,26 +29,42 @@ Hands-on Windows, networking, troubleshooting, and IT support labs documented fo
 7. [Device Manager and Driver Troubleshooting](labs/07-device-manager-driver-troubleshooting.md)
 8. [Windows Update and System Repair Troubleshooting](labs/08-windows-update-system-repair-troubleshooting.md)
 
+### Active Directory Administration
+
+9. [Active Directory User Provisioning](labs/09-active-directory-user-provisioning.md)
+
 ## Skills Demonstrated
 
-- Windows user and account administration
+### Windows Administration
+- Local user and account administration
 - Password and account-state troubleshooting
 - Windows performance troubleshooting
 - Task Manager and startup application management
-- TCP/IP and DNS troubleshooting
 - PowerShell troubleshooting
 - UAC and elevation troubleshooting
 - Software installation troubleshooting
-- NTFS permissions and ACLs
 - Device Manager and driver troubleshooting
-- Windows Update
-- System File Checker
-- DISM
+- Windows Update, SFC, and DISM
+
+### Active Directory
+- Domain user provisioning
+- Organizational unit (OU) management
+- User attribute configuration
+- Domain account administration
+
+### Networking and Permissions
+- TCP/IP and DNS troubleshooting
+- NTFS permissions and access control lists (ACLs)
+
+### Troubleshooting Methodology
+- Problem identification
 - Root-cause analysis
-- Troubleshooting verification
+- Corrective action
+- Resolution verification
+- Technical documentation
 
 ## Purpose
 
-This repository documents hands-on IT support practice performed in a Windows home-lab environment.
+This repository documents hands-on IT support and system administration practice performed in virtualized and simulated enterprise environments.
 
-The labs focus on troubleshooting methodology, identifying root causes, applying appropriate fixes, and verifying results.
+Each lab focuses on developing practical technical skills through problem identification, configuration, troubleshooting, resolution, and verification.
