@@ -14,11 +14,10 @@ placement based on departmental requirements.
 
 ## Scenario
 
-A simulated organization requires three new employee accounts
-across the Sales and Marketing departments.
-
-Each account must be created and configured according to
-the organization's requirements.
+A simulated organization requires three new employee
+accounts in Active Directory. Each account must be
+provisioned with the appropriate logon credentials,
+user attributes, and organizational unit placement.
 
 ## Tasks Performed
 
@@ -55,9 +54,32 @@ through the platform's validation system.
 
 ### Active Directory User Provisioning
 
-### Organizational Unit Placement
+### 1. Domain User Creation
 
-### Successful Lab Completion
+<img width="1055" height="783" alt="SCR-20261219-ecjq" src="https://github.com/user-attachments/assets/358b91df-7cc0-4e08-a33f-daf43c9e22eb" />
+
+
+### 2. User Account Configuration
+
+<img width="1047" height="780" alt="SCR-20261219-eefy" src="https://github.com/user-attachments/assets/cfd71a3f-31e0-4f4e-9621-013563f88871" />
+
+<img width="1048" height="782" alt="SCR-20261219-eeso" src="https://github.com/user-attachments/assets/19020fbf-f7b5-441a-9ee2-31e2f459d02e" />
+
+### 3. User Attribute Configuration
+
+<img width="1040" height="783" alt="image" src="https://github.com/user-attachments/assets/2881eecc-2d71-4940-b161-af2e4d227bef" />
+
+### 4. Organizational Unit Placement
+
+<img width="1053" height="787" alt="image" src="https://github.com/user-attachments/assets/0f199375-c314-4140-ab9a-f63c0d635efa" />
+
+### 5. Successful Lab Completion
+
+Successfully completed all six lab objectives, verified
+through Server Academy's automated validation system.
+
+<img width="1810" height="844" alt="image" src="https://github.com/user-attachments/assets/987a9c63-bfda-4e75-b2f2-7851a24f09d4" />
+
 
 ## Skills Demonstrated
 
@@ -69,9 +91,12 @@ through the platform's validation system.
 
 ## Key Takeaways
 
-Organizational units provide a logical structure for managing
-Active Directory objects and can influence Group Policy
-application and administrative delegation.
-
-Accurate user provisioning is an essential component of
-employee onboarding and enterprise IT support.
+- Organizational units provide a logical structure for
+  managing Active Directory objects, applying Group Policy,
+  and delegating administrative responsibilities.
+- Configuring a user's Department attribute does not
+  automatically determine or change their OU placement.
+- Domain user accounts are centrally managed through
+  Active Directory, unlike local Windows user accounts.
+- Accurate user provisioning is an essential component
+  of employee onboarding and enterprise IT support.
