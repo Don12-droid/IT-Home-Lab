@@ -32,6 +32,7 @@ Hands-on Windows, Active Directory, networking, and IT support labs focused on p
 ### Active Directory Administration
 
 9. [Active Directory User Provisioning](labs/09-active-directory-user-provisioning.md)
+10. [Active Directory Password Resets and Account Unlocks](labs/10-active-directory-password-reset-account-unlock.md)
 
 ## Skills Demonstrated
 
@@ -51,6 +52,10 @@ Hands-on Windows, Active Directory, networking, and IT support labs focused on p
 - Organizational unit (OU) management
 - User attribute configuration
 - Domain account administration
+- Account lockout identification and resolution
+- Administrative password resets
+- Mandatory password changes at next logon
+- Domain account access troubleshooting
 
 ### Networking and Permissions
 - TCP/IP and DNS troubleshooting
@@ -61,6 +66,7 @@ Hands-on Windows, Active Directory, networking, and IT support labs focused on p
 - Root-cause analysis
 - Corrective action
 - Resolution verification
+- Help desk ticket resolution
 - Technical documentation
 
 ## Purpose
@@ -68,3 +74,5 @@ Hands-on Windows, Active Directory, networking, and IT support labs focused on p
 This repository documents hands-on IT support and system administration practice performed in virtualized and simulated enterprise environments.
 
 Each lab focuses on developing practical technical skills through problem identification, configuration, troubleshooting, resolution, and verification.
+
+The objective is to build practical experience relevant to IT support, help desk operations, and system administration while preparing for the CompTIA A+ certification.
